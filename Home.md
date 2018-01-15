@@ -7,3 +7,4 @@
 
 
 [ローカルファイル](C:\projects\bakery\bakery2_doc\game\AI\【AI】ピカチュウのフィールドAIフロー.xlsx)
+"C:\projects\bakery\bakery2_doc\game\AI\【AI】ピカチュウのフィールドAIフロー.xlsx"
