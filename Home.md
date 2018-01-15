@@ -6,4 +6,4 @@
 [更新日時：2018/01/15 11:06] //ここは手打ち
 
 
-[ファイル](C:\projects\bakery\bakery2_doc\game\AI\【AI】ピカチュウのフィールドAIフロー.xlsx)
+[ローカルファイル](C:\projects\bakery\bakery2_doc\game\AI\【AI】ピカチュウのフィールドAIフロー.xlsx)
